@@ -1,4 +1,4 @@
-![alt text](image.png)<div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=F5D0FE&descAlignY=62&animation=twinkling"/>
 
@@ -50,10 +50,9 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 <img src="https://img.shields.io/badge/Power_Query-500724?style=for-the-badge&labelColor=500724&color=500724"/>
 <img src="https://img.shields.io/badge/Power_Pivot-500724?style=for-the-badge&labelColor=500724&color=500724"/>
 
-**Development**<br/>
-<img src="https://img.shields.io/badge/Git-27272A?style=for-the-badge&labelColor=27272A&color=27272A"/>
-<img src="https://img.shields.io/badge/GitHub-27272A?style=for-the-badge&labelColor=27272A&color=27272A"/>
-<img src="https://img.shields.io/badge/VS_Code-27272A?style=for-the-badge&labelColor=27272A&color=27272A"/>
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
