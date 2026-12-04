@@ -97,19 +97,6 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=GITHUB+STATS"/>
-
-<br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0ahmedhassan1&show_icons=true&hide_border=true&bg_color=0F0A1E&title_color=C084FC&icon_color=EC4899&text_color=E9D5FF"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0ahmedhassan1&layout=compact&hide_border=true&bg_color=0F0A1E&title_color=C084FC&text_color=E9D5FF"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
-
-<br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=LET'S+CONNECT"/>
 
 <br/>
