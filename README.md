@@ -1,4 +1,4 @@
-<div align="center">
+![alt text](image.png)<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=F5D0FE&descAlignY=62&animation=twinkling"/>
 
@@ -36,36 +36,24 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=TECH+STACK"/>
 
-<br/>
-
 **Data Analysis**<br/>
-<img src="https://img.shields.io/badge/Excel-1E1B4B?style=for-the-badge&logo=microsoftexcel&logoColor=C084FC"/>
-<img src="https://img.shields.io/badge/SQL_Server-1E1B4B?style=for-the-badge&logo=microsoftsqlserver&logoColor=C084FC"/>
-<img src="https://img.shields.io/badge/Python-1E1B4B?style=for-the-badge&logo=python&logoColor=C084FC"/>
-<img src="https://img.shields.io/badge/NumPy-1E1B4B?style=for-the-badge&logo=numpy&logoColor=C084FC"/>
-
-<br/>
+<img src="https://img.shields.io/badge/Excel-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
+<img src="https://img.shields.io/badge/SQL_Server-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
+<img src="https://img.shields.io/badge/Python-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
+<img src="https://img.shields.io/badge/NumPy-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
 
 **Business Intelligence**<br/>
-<img src="https://img.shields.io/badge/Power_BI-500724?style=for-the-badge&logo=powerbi&logoColor=F9A8D4"/>
-<img src="https://img.shields.io/badge/Looker_Studio-500724?style=for-the-badge&logo=looker&logoColor=F9A8D4"/>
-
-<br/>
+<img src="https://img.shields.io/badge/Power_BI-500724?style=for-the-badge&labelColor=500724&color=500724"/>
+<img src="https://img.shields.io/badge/Looker_Studio-500724?style=for-the-badge&labelColor=500724&color=500724"/>
 
 **Data Tools**<br/>
-<img src="https://img.shields.io/badge/Power_Query-500724?style=for-the-badge&logo=microsoft&logoColor=F9A8D4"/>
-<img src="https://img.shields.io/badge/Power_Pivot-500724?style=for-the-badge&logo=microsoft&logoColor=F9A8D4"/>
-
-<br/>
+<img src="https://img.shields.io/badge/Power_Query-500724?style=for-the-badge&labelColor=500724&color=500724"/>
+<img src="https://img.shields.io/badge/Power_Pivot-500724?style=for-the-badge&labelColor=500724&color=500724"/>
 
 **Development**<br/>
-<img src="https://img.shields.io/badge/Git-27272A?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-27272A?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-27272A?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
+<img src="https://img.shields.io/badge/Git-27272A?style=for-the-badge&labelColor=27272A&color=27272A"/>
+<img src="https://img.shields.io/badge/GitHub-27272A?style=for-the-badge&labelColor=27272A&color=27272A"/>
+<img src="https://img.shields.io/badge/VS_Code-27272A?style=for-the-badge&labelColor=27272A&color=27272A"/>
 
 <br/>
 
