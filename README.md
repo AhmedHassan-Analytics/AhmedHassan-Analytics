@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
@@ -30,15 +30,11 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=TECH+STACK"/>
-
-<br/>
-
-<img src="assets/skills-marquee.svg" width="100%"/>
 
 <br/>
 
@@ -69,7 +65,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
@@ -83,7 +79,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
@@ -97,7 +93,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
@@ -110,7 +106,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
