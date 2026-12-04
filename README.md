@@ -74,9 +74,10 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-| Clean | Explore | Visualize | Report |
-|:---:|:---:|:---:|:---:|
-| Fix missing values, duplicates and messy formats | Find trends, outliers and relationships | Build clear dashboards in Power BI and Looker Studio | Turn numbers into insights people can act on |
+<table>
+<tr><td align="center" width="25%"><img src="https://img.shields.io/badge/Clean-5B21B6?style=for-the-badge&labelColor=5B21B6&color=5B21B6"/></td><td align="center" width="25%"><img src="https://img.shields.io/badge/Explore-7C3AED?style=for-the-badge&labelColor=7C3AED&color=7C3AED"/></td><td align="center" width="25%"><img src="https://img.shields.io/badge/Visualize-BE185D?style=for-the-badge&labelColor=BE185D&color=BE185D"/></td><td align="center" width="25%"><img src="https://img.shields.io/badge/Report-EC4899?style=for-the-badge&labelColor=EC4899&color=EC4899"/></td></tr>
+<tr><td align="center" valign="top">Fix missing values, duplicates and messy formats</td><td align="center" valign="top">Find trends, outliers and relationships</td><td align="center" valign="top">Build clear dashboards in Power BI and Looker Studio</td><td align="center" valign="top">Turn numbers into insights people can act on</td></tr>
+</table>
 
 <br/>
 
