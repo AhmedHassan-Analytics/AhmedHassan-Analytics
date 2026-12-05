@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=F5D0FE&descAlignY=62&animation=twinkling"/>
 
 <a href="https://www.linkedin.com/in/ahmed-hassan-mohamed0/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/0ahmedhassan1"><img src="https://img.shields.io/badge/GitHub-Follow_Me-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/AhmedHassan-Analytics"><img src="https://img.shields.io/badge/GitHub-Follow_Me-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -94,11 +94,11 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 Open to Data Analyst and BI opportunities.
 
 <a href="https://www.linkedin.com/in/ahmed-hassan-mohamed0/"><img src="https://img.shields.io/badge/LinkedIn-Professional_Network-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/0ahmedhassan1"><img src="https://img.shields.io/badge/GitHub-My_Profile-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/AhmedHassan-Analytics"><img src="https://img.shields.io/badge/GitHub-My_Profile-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=0ahmedhassan1&label=PROFILE+VIEWS&style=for-the-badge&color=5B21B6&labelColor=1E1B4B"/>
+<img src="https://komarev.com/ghpvc/?username=AhmedHassan-Analytics&label=PROFILE+VIEWS&style=for-the-badge&color=5B21B6&labelColor=1E1B4B"/>
 
 <br/>
 
