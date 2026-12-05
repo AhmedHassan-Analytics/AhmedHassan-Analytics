@@ -60,9 +60,9 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="https://img.shields.io/badge/Google-Data_Analytics_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<a href="https://coursera.org/verify/professional-cert/XO7CT1H51LXW"><img src="https://img.shields.io/badge/Google-Data_Analytics_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
 <br/><br/>
-<img src="https://img.shields.io/badge/IBM-Data_Analyst_Professional_Certificate-0F62FE?style=for-the-badge&logo=ibm&logoColor=white"/>
+<a href="https://coursera.org/verify/professional-cert/V0YX94BWD59O"><img src="https://img.shields.io/badge/IBM-Data_Analyst_Professional_Certificate-0F62FE?style=for-the-badge&logo=ibm&logoColor=white"/></a>
 
 <br/><br/>
 
