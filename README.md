@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=8B5CF6&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=DB2777&descAlignY=62&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=56&fontColor=FDE68A&fontAlignY=38&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=F5D0FE&descAlignY=58&animation=twinkling"/>
 
 <a href="https://www.linkedin.com/in/ahmed-hassan-mohamed0/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/AhmedHassan-Analytics"><img src="https://img.shields.io/badge/GitHub-Follow_Me-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
