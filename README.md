@@ -39,18 +39,18 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 <br/>
 
 **Data Analysis**<br/>
-<img src="https://img.shields.io/badge/Excel-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
-<img src="https://img.shields.io/badge/SQL_Server-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
-<img src="https://img.shields.io/badge/Python-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
-<img src="https://img.shields.io/badge/NumPy-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
+<img src="https://img.shields.io/badge/Excel-6D28D9?style=for-the-badge&labelColor=6D28D9&color=6D28D9"/>
+<img src="https://img.shields.io/badge/SQL_Server-6D28D9?style=for-the-badge&labelColor=6D28D9&color=6D28D9"/>
+<img src="https://img.shields.io/badge/Python-6D28D9?style=for-the-badge&labelColor=6D28D9&color=6D28D9"/>
+<img src="https://img.shields.io/badge/NumPy-6D28D9?style=for-the-badge&labelColor=6D28D9&color=6D28D9"/>
 
 **Business Intelligence**<br/>
-<img src="https://img.shields.io/badge/Power_BI-500724?style=for-the-badge&labelColor=500724&color=500724"/>
-<img src="https://img.shields.io/badge/Looker_Studio-500724?style=for-the-badge&labelColor=500724&color=500724"/>
+<img src="https://img.shields.io/badge/Power_BI-BE185D?style=for-the-badge&labelColor=BE185D&color=BE185D"/>
+<img src="https://img.shields.io/badge/Looker_Studio-BE185D?style=for-the-badge&labelColor=BE185D&color=BE185D"/>
 
 **Data Tools**<br/>
-<img src="https://img.shields.io/badge/Power_Query-500724?style=for-the-badge&labelColor=500724&color=500724"/>
-<img src="https://img.shields.io/badge/Power_Pivot-500724?style=for-the-badge&labelColor=500724&color=500724"/>
+<img src="https://img.shields.io/badge/Power_Query-4338CA?style=for-the-badge&labelColor=4338CA&color=4338CA"/>
+<img src="https://img.shields.io/badge/Power_Pivot-4338CA?style=for-the-badge&labelColor=4338CA&color=4338CA"/>
 
 <br/>
 
