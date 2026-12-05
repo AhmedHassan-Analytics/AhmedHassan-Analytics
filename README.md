@@ -98,10 +98,6 @@ Open to Data Analyst and BI opportunities.
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=AhmedHassan-Analytics&label=PROFILE+VIEWS&style=for-the-badge&color=5B21B6&labelColor=1E1B4B"/>
-
-<br/>
-
 **DATA · INSIGHTS · DECISIONS**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:EC4899,50:5B21B6,100:0F0A1E&section=footer"/>
