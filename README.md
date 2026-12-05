@@ -1,13 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=F5D0FE&descAlignY=62&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=8B5CF6&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=DB2777&descAlignY=62&animation=twinkling"/>
 
 <a href="https://www.linkedin.com/in/ahmed-hassan-mohamed0/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/AhmedHassan-Analytics"><img src="https://img.shields.io/badge/GitHub-Follow_Me-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1300&color=C084FC&center=true&vCenter=true&width=680&lines=Turning+raw+data+into+decisions;Clean+%E2%86%92+Analyze+%E2%86%92+Visualize+%E2%86%92+Decide;Excel+%7C+SQL+%7C+Python+%7C+Power+BI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1300&color=8B5CF6&center=true&vCenter=true&width=680&lines=Turning+raw+data+into+decisions;Clean+%E2%86%92+Analyze+%E2%86%92+Visualize+%E2%86%92+Decide;Excel+%7C+SQL+%7C+Python+%7C+Power+BI"/>
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=ABOUT+ME"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=500&height=40&lines=ABOUT+ME"/>
 
 <br/>
 
@@ -34,7 +34,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=TECH+STACK"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=500&height=40&lines=TECH+STACK"/>
 
 <br/>
 
@@ -58,7 +58,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=CERTIFICATIONS"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=500&height=40&lines=CERTIFICATIONS"/>
 
 <br/>
 
@@ -72,7 +72,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=HOW+I+WORK"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=500&height=40&lines=HOW+I+WORK"/>
 
 <br/>
 
@@ -87,7 +87,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=LET'S+CONNECT"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=500&height=40&lines=LET'S+CONNECT"/>
 
 <br/>
 
