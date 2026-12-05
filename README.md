@@ -17,24 +17,26 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=ABOUT+ME"/>
 
-</div>
+<br/>
 
 I'm a **Data Analyst** who transforms raw, messy data into clear insights that support smarter business decisions. I enjoy exploring datasets, spotting patterns, and turning numbers into reports and dashboards that anyone can understand.
 
-<div align="center">
+<br/>
 
 <img src="https://img.shields.io/badge/Data_Cleaning-5B21B6?style=flat-square"/>
 <img src="https://img.shields.io/badge/Exploratory_Analysis-7C3AED?style=flat-square"/>
 <img src="https://img.shields.io/badge/Dashboards-BE185D?style=flat-square"/>
 <img src="https://img.shields.io/badge/Reporting-EC4899?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=TECH+STACK"/>
+
+<br/>
 
 **Data Analysis**<br/>
 <img src="https://img.shields.io/badge/Excel-1E1B4B?style=for-the-badge&labelColor=1E1B4B&color=1E1B4B"/>
@@ -64,7 +66,7 @@ I'm a **Data Analyst** who transforms raw, messy data into clear insights that s
 <br/><br/>
 <a href="https://coursera.org/verify/professional-cert/V0YX94BWD59O"><img src="https://img.shields.io/badge/IBM-Data_Analyst_Professional_Certificate-0F62FE?style=for-the-badge&logo=ibm&logoColor=white"/></a>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:5B21B6,50:EC4899,100:5B21B6"/>
 
@@ -98,7 +100,7 @@ Open to Data Analyst and BI opportunities.
 
 <img src="https://komarev.com/ghpvc/?username=0ahmedhassan1&label=PROFILE+VIEWS&style=for-the-badge&color=5B21B6&labelColor=1E1B4B"/>
 
-<br/><br/>
+<br/>
 
 **DATA · INSIGHTS · DECISIONS**
 
