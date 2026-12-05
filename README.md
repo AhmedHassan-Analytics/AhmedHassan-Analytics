@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F0A1E,50:5B21B6,100:EC4899&text=AHMED%20HASSAN&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=18&descColor=F5D0FE&descAlignY=62&animation=twinkling"/>
 
 <a href="https://www.linkedin.com/in/ahmed-hassan-mohamed0/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/AhmedHassan-Analytics"><img src="https://img.shields.io/github/followers/AhmedHassan-Analytics?label=Follow+Me&style=for-the-badge&logo=github&logoColor=white&labelColor=BE185D&color=500724"/></a>
+<a href="https://github.com/AhmedHassan-Analytics"><img src="https://img.shields.io/badge/GitHub-Follow_Me-BE185D?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
